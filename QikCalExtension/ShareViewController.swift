@@ -119,7 +119,7 @@ class ShareViewController: UIViewController {
 
         store.requestFullAccessToEvents { granted, error in
             guard granted, error == nil else {
-                Task { await self.showError("Calendar access denied.") }
+                Task { @MainActor in self.showError("Calendar access denied.") }
                 return
             }
 
