@@ -10,10 +10,18 @@
 		DA2CC8572FD74C1300C0285A /* EventKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA2CC8552FD74C0F00C0285A /* EventKitUI.framework */; };
 		DA2CC85A2FD74C1500C0285A /* FoundationModels.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA2CC8532FD74C0500C0285A /* FoundationModels.framework */; };
 		DA93F9482FD899BC006A2B5A /* QikCalCore in Frameworks */ = {isa = PBXBuildFile; productRef = DA93F9472FD899BC006A2B5A /* QikCalCore */; };
+		DA93F9572FD8AB36006A2B5A /* Fixtures in Resources */ = {isa = PBXBuildFile; fileRef = DA93F9562FD8AB36006A2B5A /* Fixtures */; };
 		DAE9D7242FD5FF800092861B /* QikCalExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DAE9D71A2FD5FF800092861B /* QikCalExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		DA93F9512FD8AAAA006A2B5A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DAE9D7002FD5FF230092861B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DAE9D7072FD5FF230092861B;
+			remoteInfo = qikcal;
+		};
 		DAE9D7222FD5FF800092861B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = DAE9D7002FD5FF230092861B /* Project object */;
@@ -40,6 +48,8 @@
 /* Begin PBXFileReference section */
 		DA2CC8532FD74C0500C0285A /* FoundationModels.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FoundationModels.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/FoundationModels.framework; sourceTree = DEVELOPER_DIR; };
 		DA2CC8552FD74C0F00C0285A /* EventKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKitUI.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/EventKitUI.framework; sourceTree = DEVELOPER_DIR; };
+		DA93F94D2FD8AAAA006A2B5A /* qikcalTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = qikcalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA93F9562FD8AB36006A2B5A /* Fixtures */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Fixtures; path = Tests/Fixtures; sourceTree = "<group>"; };
 		DAE9D7082FD5FF230092861B /* qikcal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = qikcal.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DAE9D71A2FD5FF800092861B /* QikCalExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = QikCalExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -55,6 +65,11 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		DA93F94E2FD8AAAA006A2B5A /* qikcalTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = qikcalTests;
+			sourceTree = "<group>";
+		};
 		DAE9D70A2FD5FF230092861B /* qikcal */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = qikcal;
@@ -71,6 +86,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		DA93F94A2FD8AAAA006A2B5A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		DAE9D7052FD5FF230092861B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -103,8 +125,10 @@
 		DAE9D6FF2FD5FF230092861B = {
 			isa = PBXGroup;
 			children = (
+				DA93F9562FD8AB36006A2B5A /* Fixtures */,
 				DAE9D70A2FD5FF230092861B /* qikcal */,
 				DAE9D71B2FD5FF800092861B /* QikCalExtension */,
+				DA93F94E2FD8AAAA006A2B5A /* qikcalTests */,
 				DA2CC8522FD74C0400C0285A /* Frameworks */,
 				DAE9D7092FD5FF230092861B /* Products */,
 			);
@@ -115,6 +139,7 @@
 			children = (
 				DAE9D7082FD5FF230092861B /* qikcal.app */,
 				DAE9D71A2FD5FF800092861B /* QikCalExtension.appex */,
+				DA93F94D2FD8AAAA006A2B5A /* qikcalTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -122,6 +147,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		DA93F94C2FD8AAAA006A2B5A /* qikcalTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA93F9532FD8AAAA006A2B5A /* Build configuration list for PBXNativeTarget "qikcalTests" */;
+			buildPhases = (
+				DA93F9492FD8AAAA006A2B5A /* Sources */,
+				DA93F94A2FD8AAAA006A2B5A /* Frameworks */,
+				DA93F94B2FD8AAAA006A2B5A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DA93F9522FD8AAAA006A2B5A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DA93F94E2FD8AAAA006A2B5A /* qikcalTests */,
+			);
+			name = qikcalTests;
+			packageProductDependencies = (
+			);
+			productName = qikcalTests;
+			productReference = DA93F94D2FD8AAAA006A2B5A /* qikcalTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		DAE9D7072FD5FF230092861B /* qikcal */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = DAE9D7132FD5FF240092861B /* Build configuration list for PBXNativeTarget "qikcal" */;
@@ -179,6 +227,10 @@
 				LastSwiftUpdateCheck = 2650;
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
+					DA93F94C2FD8AAAA006A2B5A = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = DAE9D7072FD5FF230092861B;
+					};
 					DAE9D7072FD5FF230092861B = {
 						CreatedOnToolsVersion = 26.5;
 					};
@@ -206,11 +258,20 @@
 			targets = (
 				DAE9D7072FD5FF230092861B /* qikcal */,
 				DAE9D7192FD5FF800092861B /* QikCalExtension */,
+				DA93F94C2FD8AAAA006A2B5A /* qikcalTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		DA93F94B2FD8AAAA006A2B5A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA93F9572FD8AB36006A2B5A /* Fixtures in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		DAE9D7062FD5FF230092861B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -228,6 +289,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		DA93F9492FD8AAAA006A2B5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		DAE9D7042FD5FF230092861B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -245,6 +313,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		DA93F9522FD8AAAA006A2B5A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DAE9D7072FD5FF230092861B /* qikcal */;
+			targetProxy = DA93F9512FD8AAAA006A2B5A /* PBXContainerItemProxy */;
+		};
 		DAE9D7232FD5FF800092861B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = DAE9D7192FD5FF800092861B /* QikCalExtension */;
@@ -253,6 +326,53 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		DA93F9542FD8AAAA006A2B5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C538VUB3S6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RJ.qikcalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/qikcal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/qikcal";
+			};
+			name = Debug;
+		};
+		DA93F9552FD8AAAA006A2B5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C538VUB3S6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RJ.qikcalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/qikcal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/qikcal";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		DAE9D7112FD5FF240092861B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -536,6 +656,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		DA93F9532FD8AAAA006A2B5A /* Build configuration list for PBXNativeTarget "qikcalTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA93F9542FD8AAAA006A2B5A /* Debug */,
+				DA93F9552FD8AAAA006A2B5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		DAE9D7032FD5FF230092861B /* Build configuration list for PBXProject "qikcal" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
