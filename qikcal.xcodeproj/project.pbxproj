@@ -11,6 +11,7 @@
 		DA2CC85A2FD74C1500C0285A /* FoundationModels.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA2CC8532FD74C0500C0285A /* FoundationModels.framework */; };
 		DA93F9482FD899BC006A2B5A /* QikCalCore in Frameworks */ = {isa = PBXBuildFile; productRef = DA93F9472FD899BC006A2B5A /* QikCalCore */; };
 		DA93F9572FD8AB36006A2B5A /* Fixtures in Resources */ = {isa = PBXBuildFile; fileRef = DA93F9562FD8AB36006A2B5A /* Fixtures */; };
+		DA93F95B2FD8ADA8006A2B5A /* QikCalCore in Frameworks */ = {isa = PBXBuildFile; productRef = DA93F95A2FD8ADA8006A2B5A /* QikCalCore */; };
 		DAE9D7242FD5FF800092861B /* QikCalExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DAE9D71A2FD5FF800092861B /* QikCalExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
@@ -90,6 +91,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DA93F95B2FD8ADA8006A2B5A /* QikCalCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -165,6 +167,7 @@
 			);
 			name = qikcalTests;
 			packageProductDependencies = (
+				DA93F95A2FD8ADA8006A2B5A /* QikCalCore */,
 			);
 			productName = qikcalTests;
 			productReference = DA93F94D2FD8AAAA006A2B5A /* qikcalTests.xctest */;
@@ -703,6 +706,11 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		DA93F9472FD899BC006A2B5A /* QikCalCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DA93F9462FD8997B006A2B5A /* XCLocalSwiftPackageReference "QikCalCore" */;
+			productName = QikCalCore;
+		};
+		DA93F95A2FD8ADA8006A2B5A /* QikCalCore */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = DA93F9462FD8997B006A2B5A /* XCLocalSwiftPackageReference "QikCalCore" */;
 			productName = QikCalCore;
