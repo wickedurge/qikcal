@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "image": "test-images_r1c1.png",
+    "date": "2026-06-17",
+    "startTime": "14:00",
+    "checkTime": true,
+    "endDate": "",
+    "title": "coffee",
+    "location": "Joe's Coffee Shop"
+  },
+  {
+    "image": "test-images_r1c3.png",
+    "date": "2026-06-17",
+    "startTime": "",
+    "checkTime": true,
+    "endDate": "",
+    "title": "coffee",
+    "location": "Joe's Coffee Shop"
+  },
+  {
+    "image": "test-images_r1c4.png",
+    "date": "2026-06-17",
+    "startTime": "14:00",
+    "checkTime": true,
+    "endDate": "",
+    "title": "",
+    "location": ""
+  }
+]
