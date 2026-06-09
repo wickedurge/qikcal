@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "QikCalCore",
-    platforms: [.iOS(.v18)],
+    platforms: [.iOS("26.0")],
     products: [
         .library(name: "QikCalCore", targets: ["QikCalCore"]),
     ],

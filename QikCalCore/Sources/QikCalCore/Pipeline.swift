@@ -23,7 +23,7 @@ public struct ParsedEventDetails {
 
 // MARK: - Pipeline
 
-public func runPipelineOnImage(_ image: UIImage, statusUpdate: ((String) -> Void)? = nil) async throws -> ParsedEventDetails {
+public func runPipelineOnImage(_ image: UIImage, statusUpdate: (@Sendable (String) -> Void)? = nil) async throws -> ParsedEventDetails {
     guard let cgImage = image.cgImage else {
         throw NSError(domain: "QikCalCore", code: 1, userInfo: [NSLocalizedDescriptionKey: "Couldn't get CGImage"])
     }
