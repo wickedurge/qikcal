@@ -6,14 +6,66 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DA2CC8572FD74C1300C0285A /* EventKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA2CC8552FD74C0F00C0285A /* EventKitUI.framework */; };
+		DA2CC85A2FD74C1500C0285A /* FoundationModels.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA2CC8532FD74C0500C0285A /* FoundationModels.framework */; };
+		DA93F9482FD899BC006A2B5A /* QikCalCore in Frameworks */ = {isa = PBXBuildFile; productRef = DA93F9472FD899BC006A2B5A /* QikCalCore */; };
+		DAE9D7242FD5FF800092861B /* QikCalExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DAE9D71A2FD5FF800092861B /* QikCalExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DAE9D7222FD5FF800092861B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DAE9D7002FD5FF230092861B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DAE9D7192FD5FF800092861B;
+			remoteInfo = QikCalExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DAE9D7292FD5FF800092861B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DAE9D7242FD5FF800092861B /* QikCalExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		DA2CC8532FD74C0500C0285A /* FoundationModels.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FoundationModels.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/FoundationModels.framework; sourceTree = DEVELOPER_DIR; };
+		DA2CC8552FD74C0F00C0285A /* EventKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKitUI.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/EventKitUI.framework; sourceTree = DEVELOPER_DIR; };
 		DAE9D7082FD5FF230092861B /* qikcal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = qikcal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAE9D71A2FD5FF800092861B /* QikCalExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = QikCalExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DAE9D7252FD5FF800092861B /* Exceptions for "QikCalExtension" folder in "QikCalExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DAE9D7192FD5FF800092861B /* QikCalExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		DAE9D70A2FD5FF230092861B /* qikcal */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = qikcal;
+			sourceTree = "<group>";
+		};
+		DAE9D71B2FD5FF800092861B /* QikCalExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DAE9D7252FD5FF800092861B /* Exceptions for "QikCalExtension" folder in "QikCalExtension" target */,
+			);
+			path = QikCalExtension;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,16 +75,37 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DA2CC8572FD74C1300C0285A /* EventKitUI.framework in Frameworks */,
+				DA2CC85A2FD74C1500C0285A /* FoundationModels.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAE9D7172FD5FF800092861B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA93F9482FD899BC006A2B5A /* QikCalCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		DA2CC8522FD74C0400C0285A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DA2CC8552FD74C0F00C0285A /* EventKitUI.framework */,
+				DA2CC8532FD74C0500C0285A /* FoundationModels.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		DAE9D6FF2FD5FF230092861B = {
 			isa = PBXGroup;
 			children = (
 				DAE9D70A2FD5FF230092861B /* qikcal */,
+				DAE9D71B2FD5FF800092861B /* QikCalExtension */,
+				DA2CC8522FD74C0400C0285A /* Frameworks */,
 				DAE9D7092FD5FF230092861B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +114,7 @@
 			isa = PBXGroup;
 			children = (
 				DAE9D7082FD5FF230092861B /* qikcal.app */,
+				DAE9D71A2FD5FF800092861B /* QikCalExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +129,12 @@
 				DAE9D7042FD5FF230092861B /* Sources */,
 				DAE9D7052FD5FF230092861B /* Frameworks */,
 				DAE9D7062FD5FF230092861B /* Resources */,
+				DAE9D7292FD5FF800092861B /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				DAE9D7232FD5FF800092861B /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				DAE9D70A2FD5FF230092861B /* qikcal */,
@@ -69,6 +145,29 @@
 			productName = qikcal;
 			productReference = DAE9D7082FD5FF230092861B /* qikcal.app */;
 			productType = "com.apple.product-type.application";
+		};
+		DAE9D7192FD5FF800092861B /* QikCalExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAE9D7262FD5FF800092861B /* Build configuration list for PBXNativeTarget "QikCalExtension" */;
+			buildPhases = (
+				DAE9D7162FD5FF800092861B /* Sources */,
+				DAE9D7172FD5FF800092861B /* Frameworks */,
+				DAE9D7182FD5FF800092861B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DAE9D71B2FD5FF800092861B /* QikCalExtension */,
+			);
+			name = QikCalExtension;
+			packageProductDependencies = (
+				DA93F9472FD899BC006A2B5A /* QikCalCore */,
+			);
+			productName = QikCalExtension;
+			productReference = DAE9D71A2FD5FF800092861B /* QikCalExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +182,9 @@
 					DAE9D7072FD5FF230092861B = {
 						CreatedOnToolsVersion = 26.5;
 					};
+					DAE9D7192FD5FF800092861B = {
+						CreatedOnToolsVersion = 26.5;
+					};
 				};
 			};
 			buildConfigurationList = DAE9D7032FD5FF230092861B /* Build configuration list for PBXProject "qikcal" */;
@@ -94,18 +196,29 @@
 			);
 			mainGroup = DAE9D6FF2FD5FF230092861B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DA93F9462FD8997B006A2B5A /* XCLocalSwiftPackageReference "QikCalCore" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DAE9D7092FD5FF230092861B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				DAE9D7072FD5FF230092861B /* qikcal */,
+				DAE9D7192FD5FF800092861B /* QikCalExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		DAE9D7062FD5FF230092861B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAE9D7182FD5FF800092861B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +235,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		DAE9D7162FD5FF800092861B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DAE9D7232FD5FF800092861B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DAE9D7192FD5FF800092861B /* QikCalExtension */;
+			targetProxy = DAE9D7222FD5FF800092861B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		DAE9D7112FD5FF240092861B /* Debug */ = {
@@ -246,6 +374,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = qikcal/qikcal.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = C538VUB3S6;
@@ -254,6 +383,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "  QikCal needs calendar access to create events from your screenshots.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "  QikCal needs photo access to select screenshots for testing.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -274,13 +405,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = 1;
 				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Debug;
@@ -290,6 +422,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = qikcal/qikcal.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = C538VUB3S6;
@@ -298,6 +431,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "  QikCal needs calendar access to create events from your screenshots.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -318,14 +452,84 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = 1;
 				XROS_DEPLOYMENT_TARGET = 26.5;
+			};
+			name = Release;
+		};
+		DAE9D7272FD5FF800092861B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C538VUB3S6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QikCalExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = QikCalExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RJ.qikcal.QikCalExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DAE9D7282FD5FF800092861B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C538VUB3S6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QikCalExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = QikCalExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RJ.qikcal.QikCalExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -350,7 +554,31 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		DAE9D7262FD5FF800092861B /* Build configuration list for PBXNativeTarget "QikCalExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAE9D7272FD5FF800092861B /* Debug */,
+				DAE9D7282FD5FF800092861B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		DA93F9462FD8997B006A2B5A /* XCLocalSwiftPackageReference "QikCalCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = QikCalCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DA93F9472FD899BC006A2B5A /* QikCalCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DA93F9462FD8997B006A2B5A /* XCLocalSwiftPackageReference "QikCalCore" */;
+			productName = QikCalCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DAE9D7002FD5FF230092861B /* Project object */;
 }
